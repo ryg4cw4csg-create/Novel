@@ -1,0 +1,5 @@
+*.pem
+*content-keys*
+*signing-private*
+*development-full-keys*
+.env
